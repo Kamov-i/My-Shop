@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giỏ Hàng</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="cart.js"></script>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">🛍️ ShopLong</div>
+      <nav class="menu">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="cart.html" class="active">Giỏ hàng</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main class="cart-container">
+      <h2>🛒 Giỏ Hàng Của Bạn</h2>
+      <div id="cart-items"></div>
+
+      <div class="cart-summary">
+        <h3>Tổng cộng: <span id="cart-total">0₫</span></h3>
+        <button id="checkout-btn">Thanh toán</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2025 ShopLong. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
